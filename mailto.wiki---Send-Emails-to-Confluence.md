@@ -17,7 +17,7 @@ as usual through the universial plugin manager.
 
 See: https://confluence.atlassian.com/conf610/managing-add-ons-or-plugins-952622971.html
 
-### After installation:
+### Post installation:
 
 * Visit the add-on configuration page (https://[yourcompany].atlassian.net/wiki/plugins/servlet/ac/mailtowiki/email-to-confluence-configure).
 * Registrer at least one email address ending in @mailto.wiki.
