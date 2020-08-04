@@ -16,3 +16,28 @@ This plugin works with Confluence Cloud only.
 * **Data ownership**: Sensitive data is stored within your Confluence instance and not on our servers.
 * **Data encryption**: Data sent between Confluence and our services is fully encrypted using state-of-the-art technology.
 
+# First Steps
+This add-on is available on the Atlassian Marketplace.
+
+Installtion
+
+Log into your Confluence instance as an admin.
+Click the admin dropdown and choose Add-ons.
+The Find new apps or Find new add-ons screen loads.
+Locate mailto.wiki - Send Emails to Confluence.
+Click Free trial to download and install your app.
+You're all set!
+Click Close in the Installed and ready to go dialog.
+
+After installation:
+
+Click the configure button to open the configuration page.
+Fill in the fields for the mandatory configuration.
+You need to register atleast one email adress to be able to use the plugin.
+Choose a default space into which to post.
+Choose a default content type.
+Save the configuration.
+You are ready to go. 
+
+
+
