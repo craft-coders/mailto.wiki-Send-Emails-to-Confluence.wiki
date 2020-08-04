@@ -6,6 +6,8 @@ This plugin works with Confluence Cloud only.
 
 **Feature Overview**
 * **Sending Emails to Confluence**
+* **Space-Rules** allows you to have fine-grained control over which content belongs to which space.
+* **Formatting** To keep things consistent across all your pages and blog-posts, you can decide how we should format a new page or blog-post that is created based on an incoming email.
 * **Adding Attachments**: You can add email attachments that will be uploaded to your page/blog-post
 * **Sender-Whitelist**: Define sender-suffixes (e.g. *@my-company.com) that are allowed to send emails to your @mailto.wiki addresses. All other senders will be blocked.
 * **Content-Type evaluation**: Specify whether you want email attachments added to your page/blog-post in general and if so which Content-Types should be allowed
