@@ -45,21 +45,9 @@ In this tab you can decide how images, html-tables, html formatiton etc. are tre
 
 ### 4. Attachments
 
-# Feature Overview
-* **Sending Emails to Confluence**
-* **Space-Rules** allows you to have fine-grained cStoreontrol over which content belongs to which space.
-* **Formatting** To keep things consistent across all your pages and blog-posts, you can decide how we should format a new page or blog-post that is created based on an incoming email.
-* **Adding Attachments**: You can add email attachments that will be uploaded to your page/blog-post
-* **Sender-Whitelist**: Define sender-suffixes (e.g. *@my-company.com) that are allowed to send emails to your @mailto.wiki addresses. All other senders will be blocked.
-* **Content-Type evaluation**: Specify whether you want email attachments added to your page/blog-post in general and if so which Content-Types should be allowed
-* **Spam filtering**: Our Email server is running anti-spam services to prevent spam-content from being posted to Confluence.
-* **Virus screening**: Our Email server is running virus screening services to prevent malicious attachments from being posted to Confluence.
-* **Data ownership**: Sensitive data is stored within your Confluence instance and not on our servers.
-* **Data encryption**: Data sent between Confluence and our services is fully encrypted using state-of-the-art technology.
+This plugin allows certain save attachments by default. In this tab you can allow additional file types for extensions and limit the size and number of attachments.
 
-# Further Information
-* Technical Documentation
-* FAQ
+## See Also
 * Privacy Policy
 * EULA
 
