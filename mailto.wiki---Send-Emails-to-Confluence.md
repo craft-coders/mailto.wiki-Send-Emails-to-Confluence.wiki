@@ -50,5 +50,11 @@ You find 4 further tabs for configuration within the Plugin Configuration Page.
 
 ### 4. Attachments
 
+# Further Information
+* Technical Documentation
+* FAQ
+* Privacy Policy
+* EULA
+
 
 
