@@ -1,7 +1,5 @@
-# Formatting
-
 You can set the preferred content type (plain text or HTML)
-and the allowed HTML elements in the formatting section on the configuration page.
+and the allowed HTML elements in the formatting tab on the configuration page.
 You will get very different results depending on the settings chosen.
 The following examples should help you to choose the right settings for your use case:
 
