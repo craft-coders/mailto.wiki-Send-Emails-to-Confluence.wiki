@@ -8,11 +8,17 @@ After the installation you can registrer up to 10 email addresses on our mail se
 
 ![](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/raw/master/Flow.png)
 
-## First steps
+## First Steps
 
-This add-on is available on the Atlassian Marketplace.
+### Installtion
 
-After installation:
+This add-on is available on the Atlassian Marketplace and can be installed
+as usual through the universial plugin manager.
+
+See: https://confluence.atlassian.com/conf610/managing-add-ons-or-plugins-952622971.html
+
+### After installation:
+
 * Visit the add-on configuration page (https://[yourcompany].atlassian.net/wiki/plugins/servlet/ac/mailtowiki/email-to-confluence-configure).
 * Registrer at least one email address ending in @mailto.wiki.
 * Choose a default space and content type.
@@ -31,29 +37,6 @@ That's it you can now send emails to your new email address and they will get po
 * **Virus screening**: Our Email server is running virus screening services to prevent malicious attachments from being posted to Confluence.
 * **Data ownership**: Sensitive data is stored within your Confluence instance and not on our servers.
 * **Data encryption**: Data sent between Confluence and our services is fully encrypted using state-of-the-art technology.
-
-# First Steps
-This add-on is available on the Atlassian Marketplace.
-
-## Installtion
-
-Log into your Confluence instance as an admin.
-Click the admin dropdown and choose Add-ons.
-The Find new apps or Find new add-ons screen loads.
-Locate mailto.wiki - Send Emails to Confluence.
-Click Free trial to download and install your app.
-You're all set!
-Click Close in the Installed and ready to go dialog.
-
-## After installation
-
-Click the configure button to open the configuration page.
-Fill in the fields for the mandatory configuration.
-You need to register atleast one email adress to be able to use the plugin.
-Choose a default space in which to post.
-Choose a default content type.
-Save the configuration.
-You are ready to go. 
 
 ## Advanced Settings
 You find 4 further tabs for configuration within the Plugin Configuration Page. 
