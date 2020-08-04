@@ -4,7 +4,7 @@ This add-on converts emails to Confluence pages or blog posts. Store and referen
 
 This plugin works with Confluence Cloud only.
 
-**Feature Overview**
+# Feature Overview
 * **Sending Emails to Confluence**
 * **Space-Rules** allows you to have fine-grained control over which content belongs to which space.
 * **Formatting** To keep things consistent across all your pages and blog-posts, you can decide how we should format a new page or blog-post that is created based on an incoming email.
@@ -19,7 +19,7 @@ This plugin works with Confluence Cloud only.
 # First Steps
 This add-on is available on the Atlassian Marketplace.
 
-Installtion
+## Installtion
 
 Log into your Confluence instance as an admin.
 Click the admin dropdown and choose Add-ons.
@@ -29,7 +29,7 @@ Click Free trial to download and install your app.
 You're all set!
 Click Close in the Installed and ready to go dialog.
 
-After installation:
+## After installation:
 
 Click the configure button to open the configuration page.
 Fill in the fields for the mandatory configuration.
