@@ -21,7 +21,7 @@ See: https://confluence.atlassian.com/conf610/managing-add-ons-or-plugins-952622
 
 * Visit the add-on configuration page (https://[yourcompany].atlassian.net/wiki/plugins/servlet/ac/mailtowiki/email-to-confluence-configure).
 * Registrer at least one email address.
-* Choose a default space and content type.
+* Choose a default space and content type (page or blog post).
 * Save the configuration.
 
 That's it you can now send emails to your new email address and they will get posted into you choosen default space and content type.
