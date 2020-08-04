@@ -5,7 +5,7 @@ This add-on converts emails to Confluence pages or blog posts. Store and referen
 This plugin works with Confluence Cloud only.
 
 **Feature Overview**
-* Sending Emails to Confluence
+* **Sending Emails to Confluence**
 * **Adding Attachments**: You can add email attachments that will be uploaded to your page/blog-post
 * **Sender-Whitelist**: Define sender-suffixes (e.g. *@my-company.com) that are allowed to send emails to your @mailto.wiki addresses. All other senders will be blocked.
 * **Content-Type evaluation**: Specify whether you want email attachments added to your page/blog-post in general and if so which Content-Types should be allowed
