@@ -13,11 +13,11 @@ The generated blog posts can be easily edited with the Confluence WYSIWYG-editor
 
 | Display                               |
 | ------------------------------------- |
-| ![Display](example1_display.png)  |
+| ![Display](https://raw.githubusercontent.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/master/doc/example1_display.png)  |
 
 | Editor                             |
 | ---------------------------------- |
-| ![Editor](example1_editor.png) |
+| ![Editor](https://raw.githubusercontent.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/master/doc/example1_editor.png) |
 
 #### Example 2: Preferred format text, all elements disallowed and HTML macro disabled
 
@@ -26,8 +26,8 @@ In HTML only mails all HTML will be stripped if all elements are disallowed.
 
 | Display                              | 
 | ------------------------------------ | 
-| ![Display](example2_display.png) | 
+| ![Display](https://raw.githubusercontent.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/master/doc/example2_display.png) | 
 
 | Editor                             |
 | ---------------------------------- |
-| ![Editor](example2_editor.png) |
+| ![Editor](https://raw.githubusercontent.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/master/doc/example2_editor.png) |
