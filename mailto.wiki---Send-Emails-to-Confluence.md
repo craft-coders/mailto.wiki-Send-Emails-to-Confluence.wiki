@@ -29,15 +29,26 @@ Click Free trial to download and install your app.
 You're all set!
 Click Close in the Installed and ready to go dialog.
 
-## After installation:
+## After installation
 
 Click the configure button to open the configuration page.
 Fill in the fields for the mandatory configuration.
 You need to register atleast one email adress to be able to use the plugin.
-Choose a default space into which to post.
+Choose a default space in which to post.
 Choose a default content type.
 Save the configuration.
 You are ready to go. 
+
+## Advanced Settings
+You find 4 further tabs for configuration within the Plugin Configuration Page. 
+
+### 1. Space Rules
+
+### 2. Email Suffixes
+
+### 3. Formatting
+
+### 4. Attachments
 
 
 
