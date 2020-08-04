@@ -8,6 +8,18 @@ After the installation you can registrer up to 10 email addresses on our mail se
 
 ![](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/raw/master/Flow.png)
 
+## First steps
+
+This add-on is available on the Atlassian Marketplace.
+
+After installation:
+* Visit the add-on configuration page (https://[yourcompany].atlassian.net/wiki/plugins/servlet/ac/mailtowiki/email-to-confluence-configure).
+* Registrer at least one email address ending in @mailto.wiki.
+* Choose a default space and content type.
+* Save the configuration.
+
+That's it you can now send emails to your new email address and they will get posted into you choosen default space and content type.
+
 # Feature Overview
 * **Sending Emails to Confluence**
 * **Space-Rules** allows you to have fine-grained control over which content belongs to which space.
