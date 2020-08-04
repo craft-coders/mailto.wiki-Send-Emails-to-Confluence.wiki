@@ -1,8 +1,12 @@
-Welcome to the mailto.wiki - Send Emails to Confluence wiki!
+Welcome to the mailto.wiki - Send Emails to Confluence user documentation
 
-This add-on converts emails to Confluence pages or blog posts. Store and reference your weekly/daily/monthly newsletters, your meeting notes or documentation in Confluence.
+This add-on converts emails to Confluence pages or blog posts. Store and reference newsletters, your meeting notes or documentation in Confluence Cloud.
 
-This plugin works with Confluence Cloud only.
+## How it works
+
+After the installation you can registrer up to 10 email addresses on our mail servers ending in @mailto.wiki. Then you can send emails to these addresses and they will get posted to Confluence. You can also use the email addresses to subsricbe to newsletters and use them anywhere else where you can use email.
+
+![](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/raw/master/Flow.png)
 
 # Feature Overview
 * **Sending Emails to Confluence**
