@@ -1,4 +1,4 @@
-Welcome to the mailto.wiki-Send-Emails-to-Confluence wiki!
+Welcome to the mailto.wiki - Send Emails to Confluence wiki!
 
 Additionally, to the features mentioned above, we offer various features regarding data processing and security:
 
