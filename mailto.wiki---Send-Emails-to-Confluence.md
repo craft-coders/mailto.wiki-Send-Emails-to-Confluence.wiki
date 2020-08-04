@@ -1,4 +1,4 @@
-Welcome to the mailto.wiki - Send Emails to Confluence user documentation
+Welcome to the "mailto.wiki - Send Emails to Confluence" user documentation
 
 This add-on converts emails to Confluence pages or blog posts. Store and reference newsletters, your meeting notes or documentation in Confluence Cloud.
 
