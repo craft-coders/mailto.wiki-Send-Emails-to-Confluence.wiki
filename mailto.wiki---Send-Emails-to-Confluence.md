@@ -48,8 +48,8 @@ In this tab you can decide how images, html-tables, html formatiton etc. are tre
 This plugin allows certain save attachments by default. In this tab you can allow additional file types for extensions and limit the size and number of attachments.
 
 ## See Also
-* Privacy Policy
-* EULA
+* [Privacy Policy](https://craft-coders.de/privacy-policy-mailto-wiki/)
+* [EULA](https://craft-coders.de/eula-mailto-wiki/)
 
 
 
