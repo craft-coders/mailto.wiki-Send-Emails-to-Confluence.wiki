@@ -1,6 +1,6 @@
 Welcome to the "mailto.wiki - Send Emails to Confluence" user documentation.
 
-This add-on converts emails to Confluence pages or blog posts. You can store and reference newsletters, your meeting notes or documentation in Confluence Cloud.
+This add-on converts emails to Confluence pages or blog posts. It helps you to store and reference recurring newsletters, meeting notes and documentation in Confluence Cloud.
 
 ## How it works
 
@@ -13,9 +13,9 @@ After the installation you can registrer up to 10 email addresses on our mail se
 ### Installtion
 
 This add-on is available on the Atlassian Marketplace and can be installed
-as usual through the universial plugin manager.
+as usual through the universal plugin manager.
 
-See: https://confluence.atlassian.com/conf610/managing-add-ons-or-plugins-952622971.html
+How to install add-ons: https://confluence.atlassian.com/conf610/managing-add-ons-or-plugins-952622971.html
 
 ### Post installation:
 
@@ -24,7 +24,7 @@ See: https://confluence.atlassian.com/conf610/managing-add-ons-or-plugins-952622
 * Choose a default space and content type (page or blog post).
 * Save the configuration.
 
-That's it you can now send emails to your new email address and they will get posted into you choosen default space and content type.
+That's it you can now send emails to your new email address and they will get posted into you choosen default space as page or blog post.
 
 ## Advanced Configuration
 
