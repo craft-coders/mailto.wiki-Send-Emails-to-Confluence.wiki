@@ -43,7 +43,7 @@ To fight SPAM you can limit email traffic comming from emailaddresses ending in 
 
 In this tab you can decide how images, html-tables, html formatiton etc. are treated when converting the contents of emails to confluence posts. You can also choose if you prefer html or plain text mails.
 
-[More information](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/wiki/Formatting)
+[More information](Formatting)
 
 ### 4. Attachments
 
