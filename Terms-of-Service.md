@@ -4,7 +4,7 @@ Please read these terms of service ("terms", "terms of service") carefully befor
 We will provide services to you, which are subject to the conditions stated below in this document. Every time you use our plugin, use its services or make a purchase, you accept the following conditions. This is why we urge you to read them carefully.
 
 ## Privacy Policy
-Before you continue using our plugin we advise you to read our [privacy policy](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/wiki/Privacy-Policy) regarding our user data collection. It will help you better understand our practices.
+Before you continue using our plugin we advise you to read our [privacy policy](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/wiki/Privacy-Policy) regarding our use of data collection. It will help you better understand our practices.
 
 ## Applicable Law
 By using this plugin, you agree that the laws of the Federal Republic of Germany, without regard to principles of conflict laws, will govern these terms of service, or any dispute of any sort that might come between Winter, Jülg und Gellweiler – Softwareengineering GbR and you, or its business partners and associates.
