@@ -50,5 +50,5 @@ In this tab you can decide how images, html-tables, html formatiton etc. are tre
 This plugin allows certain save attachments by default. In this tab you can allow additional file types for extensions and limit the size and number of attachments.
 
 ## See Also
-* [EULA](End-User-License-Agreement-(%22EULA%22))
+* [Terms of Service](Terms-of-Service)
 * [Privacy Policy](Privacy-Policy)
