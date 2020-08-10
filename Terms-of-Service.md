@@ -7,7 +7,7 @@ We will provide services to you, which are subject to the conditions stated belo
 Before you continue using our plugin we advise you to read our [privacy policy](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/wiki/Privacy-Policy) regarding our use of data collection. It will help you better understand our practices.
 
 ## Applicable Law
-By using this plugin, you agree that the laws of the Federal Republic of Germany, without regard to principles of conflict laws, will govern these terms of service, or any dispute of any sort that might come between Winter, Jülg und Gellweiler – Softwareengineering GbR and you, or its business partners and associates.
+By using the plugin, you agree that the laws of the Federal Republic of Germany, without regard to principles of conflict laws, will govern these terms of service, or any dispute of any sort that might come between Winter, Jülg und Gellweiler – Softwareengineering GbR and you, or its business partners and associates.
 
 ## Disputes
 Any dispute related in any way to your usage of products you purchase from us shall be arbitrated by state or federal court in Baden-Württemberg (Federal Republic of Germany), and you consent to exclusive jurisdiction and venue of such courts.
