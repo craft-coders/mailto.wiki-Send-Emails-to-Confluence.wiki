@@ -1,1 +1,1 @@
-[Moved here](mailto.wiki---Send-Emails-to-Confluence)
+The documentation [moved here](mailto.wiki---Send-Emails-to-Confluence).
