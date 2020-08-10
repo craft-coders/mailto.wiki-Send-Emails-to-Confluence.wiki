@@ -1,7 +1,7 @@
 Please read these terms of service ("terms", "terms of service") carefully before using the “mailto.wiki – Send Emails to Confluence” plugin for Atlassian Confluence (the "plugin") operated by Winter, Jülg und Gellweiler – Softwareengineering GbR ("us", 'we", "our") aka. CraftCoders.
 
 ## Conditions of Use
-We will provide their services to you, which are subject to the conditions stated below in this document. Every time you use our plugin, use its services or make a purchase, you accept the following conditions. This is why we urge you to read them carefully.
+We will provide services to you, which are subject to the conditions stated below in this document. Every time you use our plugin, use its services or make a purchase, you accept the following conditions. This is why we urge you to read them carefully.
 
 ## Privacy Policy
 Before you continue using our plugin we advise you to read our [privacy policy](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/wiki/Privacy-Policy) regarding our user data collection. It will help you better understand our practices.
