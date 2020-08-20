@@ -35,6 +35,8 @@ The configuration page offers several advanced settings in tabs:
 Here you can setup advanced rules for determining in which Confluence spaces emails will land and if they should be posted as blog posts
 or pages. The Space Rules are very similar to the configuration of email filters.
 
+[More information](Space-Rules)
+
 ### 2. Email Suffixes
 
 To fight SPAM you can limit email traffic comming from email addresses ending in certain suffixes. Like @yourcompany.tld.
