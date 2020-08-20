@@ -10,7 +10,7 @@ After the installation you can registrer up to 10 email addresses on our mail se
 
 ## First Steps
 
-### Installtion
+### Installation
 
 This add-on is available on the Atlassian Marketplace and can be installed
 as usual through the universal plugin manager.
@@ -33,11 +33,11 @@ The configuration page offers several advanced settings in tabs:
 ### 1. Space Rules
 
 Here you can setup advanced rules for determining in which Confluence spaces emails will land and if they should be posted as blog posts
-or pages.
+or pages. The Space Rules are very similar to the configuration of email filters.
 
 ### 2. Email Suffixes
 
-To fight SPAM you can limit email traffic comming from emailaddresses ending in certain suffixes. Like @yourcompany.tld.
+To fight SPAM you can limit email traffic comming from email addresses ending in certain suffixes. Like @yourcompany.tld.
 
 ### 3. Formatting
 
@@ -47,7 +47,7 @@ In this tab you can decide how images, html-tables, html formatiton etc. are tre
 
 ### 4. Attachments
 
-This plugin allows certain save attachments by default. In this tab you can allow additional file types for extensions and limit the size and number of attachments.
+This plugin allows certain attachments by default, e.g. ".jpg" images. In this tab you can allow additional file types for extensions and limit the size and number of attachments.
 
 ## See Also
 * [Terms of Service](Terms-of-Service)
