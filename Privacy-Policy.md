@@ -83,9 +83,9 @@ When using these general data and information, the Winter, Jülg und Gellweiler 
 
 When you install the “mailto.wiki – Send Emails to Confluence” plugin some general information about your Confluence instance is transmitted to our services. This information includes (1) a unique client key to identify you, (2) the URL to your Confluence instance, and (3) random generated security keys to enable two-way authentication and encryption between our services and your Confluence instance.
 
-We need to store this information on our servers to be able to provide the core functionality of the “mailto.wiki – Send Emails to Confluence” plugin. We need this information to be able to post content to your Confluence instance and to authenticate you against our services.
+We need to store this information on our servers to be able to provide the core functionality of the “mailto.wiki – Send Emailss to Confluence” plugin. We need this information to be able to post content to your Confluence instance and to authenticate you against our services.
 
-We keep storing this information for a retention period after you uninstall the “mailto.wiki – Send Emails to Confluence” plugin to reactivate your licence should you decide to reinstall the plugin.
+When you uninstall the “mailto.wiki – Send Emails to Confluence” plugin this information gets deleted.
 
 #### 5\. Emails
 
