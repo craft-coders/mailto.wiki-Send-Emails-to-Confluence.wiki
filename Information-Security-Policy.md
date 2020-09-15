@@ -30,7 +30,7 @@ We use AWS Backup as a fully managed backup service that allows us to centralize
 
 
 # Operational Security
-Only authorized employees have access to customer data stored within our applications. Authentication is done via individual passphrase-protected public keys. Unauthorized or inappropriate access to customer data is treated as a security incident. 
+Access to databases containing customer Data should always be authenticated. This includes access by applications/services, administrators, and all other users or sources. Authentication is done via individual passphrase-protected public keys. Unauthorized or inappropriate access to customer data is treated as a security incident. 
 
 # Security Processes 
 
