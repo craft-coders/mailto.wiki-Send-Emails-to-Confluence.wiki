@@ -23,6 +23,8 @@ Our Atlassian Plugins are hosted with Amazon Web Services (AWS), the industry-le
 ## Backups
 We use AWS Backup as a fully managed backup service that allows us to centralize and automate data protection across our AWS services.
 
+## Business Continuity Plan
+
 # Infrastructure Security
 # Operational Security
 # Security Processes 
