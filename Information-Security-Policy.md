@@ -1,3 +1,4 @@
+STATUS IN WORK
 # Policy Statement
 This policy addresses how Winter, Jülg und Gellweiler - Software Engineering GbR handles security requirements.
 
@@ -6,6 +7,11 @@ This policy reasonably adheres to industry standards and best practices and reas
 Protection of Winter, Jülg und Gellweiler - Software Engineering GbR proprietary software shall be addressed to ensure the continued availability of data and programs to all authorized parties and to ensure the integrity and confidentiality of impacted data and configuration controls.
 
 # Product Security
+
+## Encryption
+
+## Security Testing
+
 # Reliability
 # Infrastructure Security
 # Operational Security
