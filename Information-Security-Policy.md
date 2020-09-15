@@ -25,7 +25,12 @@ We use AWS Backup as a fully managed backup service that allows us to centralize
 
 ## Business Continuity Plan
 
+
 # Infrastructure Security
+
+
 # Operational Security
+Only authorized employees have access to customer data stored within our applications. Authentication is done via individual passphrase-protected public keys. Unauthorized or inappropriate access to customer data is treated as a security incident. 
+
 # Security Processes 
 
