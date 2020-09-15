@@ -9,7 +9,7 @@ Protection of Winter, Jülg und Gellweiler - Software Engineering GbR proprietar
 # Product Security
 
 ## Encryption
-
+To provide data confidentiality in the event of accidental or malicious data loss, all Customer Data should be encrypted. Encryption of data at rest should use at least AES 256-bit encryption. Strong cryptography and security protocols, such as TLS 1.2 or IPSEC, are required to safeguard Customer Data during transmission. The key exchange must use RSA or DSA cryptographic algorithms with a minimum key length of 2048 bits and a minimum digest length of 256. Digital signatures must use RSA, DSS with a minimum key length of 2048 bits, and minimum digest length of 256. Hashed data must use bcrypt for the hashing algorithm. Bcrypt incorporates a salt to protect against rainbow table attacks and is an adaptive function. As such, the iteration count should be balanced to ensure appropriate security vs. performance balance in order to resist brute-force search attacks. The use of any other hashing algorithm must meet industry best practices.
 
 ## Security Testing
 
