@@ -15,11 +15,13 @@ Protection of Winter, Jülg und Gellweiler - Software Engineering GbR proprietar
 
 
 # Reliability
-## Platform-wide Availability and Redundancy
+## Availability and Redundancy
 We host all of our cloud applications with AWS. Their data centers have been designed and optimized to host applications, have multiple levels of redundancy built-in, and run on a separate front-end hardware node on which application data is stored.
 
 Our Atlassian Plugins are hosted with Amazon Web Services (AWS), the industry-leading cloud hosting provider, resulting in an optimal performance with redundancy and failover options globally. 
 
+## Backups
+We use AWS Backup as a fully managed backup service that allows us to centralize and automate data protection across our AWS services.
 
 # Infrastructure Security
 # Operational Security
