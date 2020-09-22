@@ -41,5 +41,7 @@ Access to databases containing customer Data should always be authenticated. Thi
 
 Development, test, and production environments must be segregated. Separation of duties must exist between development, test, and production environments.
 
+All administrative access should be encrypted. Access via unencrypted protocols (i.e. Telnet / FTP) should be avoided, where possible. Limit the number of concurrent connections to two, where possible.
+
 # Security Processes 
 
