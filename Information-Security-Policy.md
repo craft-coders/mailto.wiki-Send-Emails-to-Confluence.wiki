@@ -39,14 +39,11 @@ The aim of this plan is to provide a reference tool for the actions required dur
 
 The plan will help to include an adequate level of detail used to maintain the business and:
 
-To ensure a prepared approach to an emergency/incident. 
-
-To facilitate an organized and coordinated response to an emergency/incident. 
-
-To provide an agreed framework within which people can work in a concerted manner to solve problems caused by an emergency/incident. 
+* To ensure a prepared approach to an emergency/incident. 
+* To facilitate an organized and coordinated response to an emergency/incident. 
+* To provide an agreed framework within which people can work in a concerted manner to solve problems caused by an emergency/incident. 
 
 The plan will also help to identify actions that could be taken in advance of an emergency or incident to reduce the risk of it happening.
-
 As the plan contains personal data we keep it confidential.
 
 # Operational Security
