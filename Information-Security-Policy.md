@@ -23,9 +23,7 @@ Manage all code through a version control system to allow viewing of change hist
 - Insufficient Logging & Monitoring
 
 ## Security Testing
-20.4. Use only Deidentified and Strongly Pseudonymized Data for testing and/or development.
-20.5. Remove test data and accounts before production systems become active.
-20.6. Follow change control procedures for all changes to system components. The procedures should include testing of operational functionality.
+Use only Deidentified and Strongly Pseudonymized Data for testing and/or development. Remove test data and accounts before production systems become active. Follow change control procedures for all changes to system components. The procedures should include testing of operational functionality.
 
 # Reliability
 ## Availability and Redundancy
