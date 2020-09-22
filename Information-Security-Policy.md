@@ -35,6 +35,19 @@ Our Atlassian Plugins are hosted with Amazon Web Services (AWS), the industry-le
 We use AWS Backup as a fully managed backup service that allows us to centralize and automate data protection across our AWS services.
 
 ## Business Continuity Plan
+The aim of this plan is to provide a reference tool for the actions required during or immediately following an emergency or incident that threatens to disrupt normal business activities. An emergency is an actual or impending situation that may cause injury, loss of life, destruction of property, or cause the interference, loss, or disruption of an organization’s normal business operations to such an extent it poses a threat. An incident is any event that may be, or may lead to, a business interruption, disruption, loss, and/or crisis. The plan will help to ensure the continuation of business-critical services by minimizing the impact of any damage to staff, premises, equipment, or records. 
+
+The plan will help to include an adequate level of detail used to maintain the business and:
+
+To ensure a prepared approach to an emergency/incident. 
+
+To facilitate an organized and coordinated response to an emergency/incident. 
+
+To provide an agreed framework within which people can work in a concerted manner to solve problems caused by an emergency/incident. 
+
+The plan will also help to identify actions that could be taken in advance of an emergency or incident to reduce the risk of it happening.
+
+As the plan contains personal data we keep it confidential.
 
 # Operational Security
 Access to databases containing customer Data should always be authenticated. This includes access by applications/services, administrators, and all other users or sources. Authentication is done via individual passphrase-protected public keys. Unauthorized or inappropriate access to customer data is treated as a security incident. 
@@ -42,7 +55,3 @@ Access to databases containing customer Data should always be authenticated. Thi
 Development, test, and production environments must be segregated. Separation of duties must exist between development, test, and production environments.
 
 All administrative access should be encrypted. Access via unencrypted protocols (i.e. Telnet / FTP) should be avoided, where possible. Limit the number of concurrent connections to two, where possible.
-
-# Security Processes 
-## Security Incident Management
-
