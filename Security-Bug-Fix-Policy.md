@@ -1,7 +1,8 @@
 # Scope
 This document describes how and when we fix security bugs. It does not describe the complete security process ([Information Security Policy](https://github.com/craft-coders/mailto.wiki-Send-Emails-to-Confluence/wiki/Information-Security-Policy)). 
 
-# Security bug fix Service Level Objectives (SLO)
+# Severity of Security Bugs
+
 We have defined the following timeframes for fixing security issues in our products:
 
 Accelerated Resolution Timeframes
