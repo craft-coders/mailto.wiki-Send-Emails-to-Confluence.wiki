@@ -12,7 +12,7 @@ Protection of Winter, Jülg und Gellweiler - Software Engineering GbR proprietar
 To provide data confidentiality in the event of accidental or malicious data loss, all Customer Data should be encrypted. Encryption of data at rest should use at least AES 256-bit encryption. Strong cryptography and security protocols, such as TLS 1.2 or IPSEC, are required to safeguard Customer Data during transmission. The key exchange must use RSA or DSA cryptographic algorithms with a minimum key length of 2048 bits and a minimum digest length of 256. Digital signatures must use RSA, DSS with a minimum key length of 2048 bits, and minimum digest length of 256. Hashed data must use bcrypt for the hashing algorithm. Bcrypt incorporates a salt to protect against rainbow table attacks and is an adaptive function. As such, the iteration count should be balanced to ensure appropriate security vs. performance balance in order to resist brute-force search attacks. The use of any other hashing algorithm must meet industry best practices.
 
 ## Development
-Manage all code through a version control system to allow viewing of change history and content. Develop all web and cloud applications based on secure coding best practices. Cover, at a minimum, prevention of common coding vulnerabilities in software development processes, including the following:
+All code should be managed through a version control system to allow viewing of change history and content. All web and cloud applications should be based on secure coding best practices. At a minimum, prevention of common coding vulnerabilities in software development processes should be covered, including the following:
 - Injection
 - Broken Authentication
 - Sensitive Data Exposure
@@ -23,7 +23,7 @@ Manage all code through a version control system to allow viewing of change hist
 - Insufficient Logging & Monitoring
 
 ## Security Testing
-Use only Deidentified and Strongly Pseudonymized Data for testing and/or development. Remove test data and accounts before production systems become active. Follow change control procedures for all changes to system components. The procedures should include testing of operational functionality.
+Only Deidentified and Strongly Pseudonymized Data should be used for testing and/or development. Test data and accounts must be removed before production systems become active. Change control procedures should be followed for all changes to system components. The procedures should include testing of operational functionality.
 
 # Reliability
 ## Availability and Redundancy
@@ -52,3 +52,4 @@ Access to databases containing customer Data should always be authenticated. Thi
 Development, test, and production environments must be segregated. Separation of duties must exist between development, test, and production environments.
 
 All administrative access should be encrypted. Access via unencrypted protocols (i.e. Telnet / FTP) should be avoided, where possible. Limit the number of concurrent connections to two, where possible.
+
