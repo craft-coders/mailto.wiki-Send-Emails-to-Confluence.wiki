@@ -1,4 +1,3 @@
-STATUS IN WORK
 # Policy Statement
 This policy addresses how Winter, Jülg und Gellweiler - Software Engineering GbR handles security requirements.
 
