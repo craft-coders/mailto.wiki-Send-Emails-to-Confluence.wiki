@@ -36,15 +36,10 @@ We use AWS Backup as a fully managed backup service that allows us to centralize
 
 ## Business Continuity Plan
 
-
-# Infrastructure Security
-0.2. Development, test, and production environments must be segregated.
-
-20.3. Separation of duties must exist between development, test, and production environments.
-
-
 # Operational Security
 Access to databases containing customer Data should always be authenticated. This includes access by applications/services, administrators, and all other users or sources. Authentication is done via individual passphrase-protected public keys. Unauthorized or inappropriate access to customer data is treated as a security incident. 
+
+Development, test, and production environments must be segregated. Separation of duties must exist between development, test, and production environments.
 
 # Security Processes 
 
